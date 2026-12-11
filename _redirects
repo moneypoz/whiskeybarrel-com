@@ -56,6 +56,12 @@
 /invest/whiskey-cask-investment-platforms-compared /invest/best-whiskey-cask-investment-platforms/ 301
 /invest/whiskey-cask-investment-platforms-compared.html /invest/best-whiskey-cask-investment-platforms/ 301
 
+# Legacy URLs Google still requests (404s in Search Console, 2026-12-11).
+/about-us/ /about 301
+/about-us /about 301
+/whiskey-cask-prices/ /invest/whisky-cask-prices/ 301
+/whiskey-cask-prices /invest/whisky-cask-prices/ 301
+
 /learn/ /invest/ 301
 /learn /invest/ 301
 /reviews/ /invest/ 301
